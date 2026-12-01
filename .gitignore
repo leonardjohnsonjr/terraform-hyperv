@@ -1,0 +1,29 @@
+.terraform*
+*.tfstate
+*.tfstate.*
+tfplan
+*.tfplan
+*.plan
+.terraform.lock.hcl
+crash.log
+*.log
+terraform.tfvars
+*.auto.tfvars
+*.auto.tfvars.json
+*.tfvars.json
+secrets.*
+*.secret
+.env
+.env.*
+
+
+.terraform/
+.agents/
+.codex/
+.venv/
+.vscode/
+# Allow committing the secrets sample file (contains placeholders only)
+!secrets.auto.tfvars.sample
+
+# Generated unattend archives (contain the admin password in plaintext)
+.generated/
